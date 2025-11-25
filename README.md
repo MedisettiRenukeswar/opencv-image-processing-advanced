@@ -90,22 +90,24 @@ python main.py
 
 ## 🖼️ Output Previews (all 14 images)
 
-These paths work automatically once results are generated.
-![0](outputs/0_original.jpg)
-![1](outputs/1_gray.jpg)
-![2](outputs/2_hsv.jpg)
-![3](outputs/3_gray_histogram.png)
-![4](outputs/4_gray_equalized.jpg)
-![5](outputs/5_gray_equalized_histogram.png)
-![6](outputs/6_color_equalized_y_channel.jpg)
-![7](outputs/7_gaussian_blur_5x5.jpg)
-![8](outputs/8_median_blur_5x5.jpg)
-![9](outputs/9_binary_otsu.jpg)
-![10](outputs/10_erode_5x5.jpg)
-![11](outputs/11_dilate_5x5.jpg)
-![12](outputs/12_open_5x5.jpg)
-![13](outputs/13_close_5x5.jpg)
-![14](outputs/14_edges_on_equalized.jpg)
+| Step | Operation | Preview |
+|------|----------|---------|
+| 0 | Original image | ![0](outputs/0_original.jpg) |
+| 1 | BGR → Grayscale | ![1](outputs/1_gray.jpg) |
+| 2 | BGR → HSV | ![2](outputs/2_hsv.jpg) |
+| 3 | Grayscale histogram | ![3](outputs/3_gray_histogram.png) |
+| 4 | Histogram equalization (contrast boost) | ![4](outputs/4_gray_equalized.jpg) |
+| 5 | Histogram after equalization | ![5](outputs/5_gray_equalized_histogram.png) |
+| 6 | Color equalization (Y channel only) | ![6](outputs/6_color_equalized_y_channel.jpg) |
+| 7 | Gaussian Blur (5×5) | ![7](outputs/7_gaussian_blur_5x5.jpg) |
+| 8 | Median Blur (5×5) | ![8](outputs/8_median_blur_5x5.jpg) |
+| 9 | Binary mask via Otsu threshold | ![9](outputs/9_binary_otsu.jpg) |
+| 10 | Erosion | ![10](outputs/10_erode_5x5.jpg) |
+| 11 | Dilation | ![11](outputs/11_dilate_5x5.jpg) |
+| 12 | Opening (denoise) | ![12](outputs/12_open_5x5.jpg) |
+| 13 | Closing (fill holes) | ![13](outputs/13_close_5x5.jpg) |
+| 14 | Canny edge detection | ![14](outputs/14_edges_on_equalized.jpg) |
+
 
 ---
 
