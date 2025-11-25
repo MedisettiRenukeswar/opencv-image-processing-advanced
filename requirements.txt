@@ -1,0 +1,14 @@
+opencv-python
+matplotlib
+numpy
+
+
+opencv
+computer-vision
+image-processing
+histogram
+contrast-enhancement
+morphology
+gaussian-blur
+median-filter
+python
