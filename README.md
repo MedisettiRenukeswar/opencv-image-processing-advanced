@@ -128,15 +128,3 @@ Next CV repos in this series will build on this:
 - CV pipelines for robotics perception
 
 ---
-
-## What you do now
-
-1. Create the repo folder.  
-2. Add `main.py`, `requirements.txt`, `samples/input.jpg`, run it.
-3. Confirm `outputs/` looks good.
-4. `git init`, `git add .`, `git commit`, create GitHub repo:
-   `opencv-image-processing-advanced`
-5. Set description + topics from above.
-6. Push.
-
----
